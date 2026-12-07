@@ -62,7 +62,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/Zarestia-Dev/rclone-manager.git
-        commit: 4bdeda77665316b3136e01ac4959969c5c68e986
+        commit: bcc49c35cbe5a4b49bfbda3c4b06acc8c7bdc65d
       
       - npm-sources.json
       - cargo-sources.json
